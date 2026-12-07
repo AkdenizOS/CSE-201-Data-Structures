@@ -1,0 +1,69 @@
+Is it a mammal?
+Does it live in water?
+Is it bigger than a car?
+Does it have teeth?
+orca
+blue whale
+Does it have flippers?
+Does it have whiskers?
+seal
+dolphin
+otter
+Is it a pet?
+Does it bark?
+dog
+Does it purr?
+cat
+rabbit
+Does it have stripes?
+Is it a big cat?
+tiger
+zebra
+Does it have a trunk?
+elephant
+Does it have a long neck?
+giraffe
+Does it hang upside down?
+Can it fly?
+bat
+sloth
+Does it eat honey?
+bear
+Does it have a pouch?
+kangaroo
+Does it have horns?
+cow
+Does it live on a farm?
+Does it roll in mud?
+pig
+horse
+Is it a primate?
+monkey
+Does it howl?
+wolf
+fox
+Can it fly?
+Is it an insect?
+butterfly
+Does it hunt at night?
+owl
+Can it talk?
+parrot
+eagle
+Does it live in water?
+Does it have eight arms?
+octopus
+Does it have sharp teeth?
+shark
+goldfish
+Is it a bird?
+penguin
+Does it have legs?
+Does it have eight legs?
+spider
+Does it jump?
+frog
+crocodile
+Does it have scales?
+snake
+worm
